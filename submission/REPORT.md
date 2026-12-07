@@ -2,7 +2,9 @@
 
 Hình thức cá nhân: Phạm Văn Nam · MSSV: 2A202603681 · Lớp: L3A (theo tên repo) · Track LogiX · Model: `Qwen/Qwen3-0.6B`.
 Repo: https://github.com/NamPham1012/K5-L3A-Track3-Day21-PhamVanNam-2A202603681-LoRASFT · Đã nộp link LMS theo xác nhận của người dùng.
-Công cụ AI đã dùng: Codex, hỗ trợ thực nghiệm và báo cáo. Link adapter và GGUF chưa có; chưa đủ thông tin để nộp hoàn chỉnh.
+Công cụ AI đã dùng: Codex, hỗ trợ thực nghiệm và báo cáo.
+
+Artifact trên Google Drive (bất kỳ ai có liên kết đều có quyền xem): [thư mục](https://drive.google.com/drive/folders/1AxKIsZ50W3ApFNS4SQHmtShPiyP9m0Aq), [adapter LoRA ZIP](https://drive.google.com/file/d/1RttRBs7gbD_btPxWfvzt2M9P1ny7K1D4/view), [GGUF F16](https://drive.google.com/file/d/1Qy1Jsrqdp31ZXJfOG5QpPiyz25wbhG9q/view), [GGUF Q8_0](https://drive.google.com/file/d/15CQJ-20QRgqFPwgwMiJhs9q5AE64vhDZ/view), [GGUF Q4_K_M](https://drive.google.com/file/d/1bFrJj5NaQkLbvmX5scnyUgCGJ-NY6IEG/view).
 
 ## 1 · Mask audit
 
@@ -39,8 +41,8 @@ Baseline mạnh nhất là base few: adapter tăng pass³ từ 0.35 lên 1.00 tr
 | GGUF Q8_0 | 639,4 | 0,9833 | 0,95 |
 | GGUF Q4_K_M | 396,7 | 1,00 | 1,00 |
 
-F16 và Q8 giảm 0,05 pass³ so với HF trong lượt thử này; Q4 bằng HF. Đây là so sánh các lượt lấy mẫu trên slice nhỏ, không chứng minh riêng lượng tử hóa gây chênh lệch. File ở `out/`; link phát hành chưa có.
+F16 và Q8 giảm 0,05 pass³ so với HF trong lượt thử này; Q4 bằng HF. Đây là so sánh các lượt lấy mẫu trên slice nhỏ, không chứng minh riêng lượng tử hóa gây chênh lệch. File gốc ở `out/`; các link Drive nằm ở đầu báo cáo.
 
 ## 5 · Kiểm chứng và giới hạn
 
-`pytest -q -p no:cacheprovider tests`: 43 passed trong môi trường biệt lập. Cần đọc và hiểu nhận xét mask, xác nhận tỷ lệ đóng góp nếu cần và bổ sung link adapter/GGUF để hoàn tất bài nộp.
+`pytest -q -p no:cacheprovider tests`: 43 passed trong môi trường biệt lập. Cần đọc và hiểu nhận xét mask, xác nhận tỷ lệ đóng góp nếu cần trước khi nộp.
